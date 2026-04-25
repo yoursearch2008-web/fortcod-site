@@ -13,6 +13,7 @@
   <meta name="twitter:title" content="Fortnite vs COD — legendary.mind" />
   <meta name="twitter:description" content="The debate is OVER. Full Fortnite vs COD breakdown. No cap fr fr." />
   <link rel="canonical" href="https://yoursearch2008-web.github.io/fortcod-site/" />
+  <meta name="google-site-verification" content="_Ch3iiU_H5oIHtBzil0EpaM1KLMHMCTqIK5EJRG35rc" />
   <title>legendary.mind — Fortnite vs COD</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
@@ -37,7 +38,7 @@
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 18px 40px;
-      background: rgba(8,8,8,0.9); backdrop-filter: blur(12px);
+      background: rgba(8,8,8,0.9); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
     .logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: var(--green); letter-spacing: 2px; text-decoration: none; }
@@ -116,6 +117,9 @@
     .newsletter-form { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
     .newsletter-input { flex: 1; min-width: 220px; padding: 14px 18px; background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 4px; color: #fff; font-size: 0.9rem; outline: none; }
     .newsletter-btn { padding: 14px 28px; background: var(--fort); color: #000; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase; border: none; border-radius: 4px; cursor: pointer; }
+    .section-no-top { padding-top: 0; }
+    .newsletter-icon { font-size: 2rem; margin-bottom: 12px; }
+    .footer-note { margin-bottom: 8px; }
 
     footer { text-align: center; padding: 40px 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.8rem; }
     footer a { color: var(--green); text-decoration: none; }
@@ -210,7 +214,7 @@
     </div>
   </section>
 
-  <section id="verdict" style="padding-top:0">
+  <section id="verdict" class="section-no-top">
     <div class="reveal">
       <div class="section-title">THE VERDICT 💀</div>
       <div class="section-sub">No cap — the real answer after testing both</div>
@@ -266,9 +270,9 @@
     </div>
   </section>
 
-  <section id="newsletter" style="padding-top:0">
+  <section id="newsletter" class="section-no-top">
     <div class="newsletter-wrap reveal">
-      <div style="font-size:2rem;margin-bottom:12px">🎮</div>
+      <div class="newsletter-icon">🎮</div>
       <div class="newsletter-title">GET FREE GAMING TIPS</div>
       <p class="newsletter-sub">Drop your email. We send you Fortnite & COD tips, meta updates, and fire guides every week. No spam, no cap.</p>
       <form class="newsletter-form" action="https://formsubmit.co/65242c239cce976e2babb10146be5ef6" method="POST">
@@ -282,7 +286,7 @@
   </section>
 
   <footer>
-    <p style="margin-bottom:8px"><a href="#">legendary.mind</a> — gaming content, no cap</p>
+    <p class="footer-note"><a href="#">legendary.mind</a> — gaming content, no cap</p>
     <p>Also check out <a href="https://yoursearch2008-web.github.io/legendary-mind-site/">GTA VI vs GTA V</a></p>
   </footer>
 

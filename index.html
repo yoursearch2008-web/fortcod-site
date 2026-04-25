@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fortnite vs COD — the debate is OVER. We broke down every category: graphics, gameplay, maps, free vs paid, competitive and more. No cap fr fr." />
+  <meta name="keywords" content="Fortnite vs COD, Fortnite vs Call of Duty, which is better, Fortnite 2025, COD 2025, battle royale comparison" />
+  <meta property="og:title" content="Fortnite vs COD — legendary.mind" />
+  <meta property="og:description" content="The debate is OVER. Full Fortnite vs Call of Duty breakdown — graphics, gameplay, maps, competitive and more." />
+  <meta property="og:url" content="https://yoursearch2008-web.github.io/fortcod-site/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fortnite vs COD — legendary.mind" />
+  <meta name="twitter:description" content="The debate is OVER. Full Fortnite vs COD breakdown. No cap fr fr." />
+  <link rel="canonical" href="https://yoursearch2008-web.github.io/fortcod-site/" />
+  <title>legendary.mind — Fortnite vs COD</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --fort:   #00d4ff;
+      --cod:    #ff6b00;
+      --dark:   #080808;
+      --card:   #111111;
+      --border: #1e1e1e;
+      --muted:  #555;
+      --green:  #00ff88;
+      --red:    #ff3c3c;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { background: var(--dark); color: #fff; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 40px;
+      background: rgba(8,8,8,0.9); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: var(--green); letter-spacing: 2px; text-decoration: none; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; transition: color 0.2s; }
+    .nav-links a:hover { color: #fff; }
+
+    .hero {
+      position: relative; min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 120px 24px 80px; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('https://image.pollinations.ai/prompt/Fortnite%20versus%20Call%20of%20Duty%20cinematic%20banner%2C%20colorful%20battle%20royale%20vs%20military%20shooter%2C%20dramatic%20lighting%2C%20ultra%20wide%2C%20no%20text%2C%20dark%20moody%204k?width=1920&height=1080&nologo=true') center/cover no-repeat;
+      filter: brightness(0.3); z-index: 0;
+    }
+    .hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, var(--dark) 100%); }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; }
+
+    .badge { display: inline-block; background: var(--red); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 5px 14px; border-radius: 2px; margin-bottom: 24px; }
+
+    .hero h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(3.5rem, 10vw, 8rem); line-height: 0.95; letter-spacing: 2px; margin-bottom: 24px; }
+    .hero h1 .fort { color: var(--fort); }
+    .hero h1 .vs { color: var(--muted); font-size: 60%; }
+    .hero h1 .cod { color: var(--cod); }
+
+    .hero p { font-size: 1.1rem; color: #aaa; max-width: 580px; margin: 0 auto 40px; line-height: 1.7; }
+
+    .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 4px; font-weight: 700; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; transition: transform 0.15s, opacity 0.15s; border: none; cursor: pointer; }
+    .btn:hover { transform: translateY(-2px); opacity: 0.9; }
+    .btn-fort { background: var(--fort); color: #000; }
+    .btn-cod { background: var(--cod); color: #fff; }
+    .btn-ghost { background: transparent; color: #fff; border: 2px solid var(--border); }
+
+    .stats { display: flex; justify-content: center; gap: 60px; padding: 40px 24px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+    .stat { text-align: center; }
+    .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; color: var(--green); letter-spacing: 1px; }
+    .stat-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+    section { padding: 80px 24px; max-width: 1100px; margin: 0 auto; }
+    .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: 2px; margin-bottom: 8px; }
+    .section-sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 48px; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 28px; transition: border-color 0.2s, transform 0.2s; text-decoration: none; color: inherit; display: block; }
+    .card:hover { border-color: var(--fort); transform: translateY(-4px); }
+    .card-tag { font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--fort); margin-bottom: 12px; }
+    .card.cod-card:hover { border-color: var(--cod); }
+    .card.cod-card .card-tag { color: var(--cod); }
+    .card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 10px; }
+    .card p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+    .card-arrow { margin-top: 20px; color: var(--green); font-size: 0.85rem; font-weight: 600; }
+
+    .verdict { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    @media (max-width: 600px) { .verdict { grid-template-columns: 1fr; } }
+    .verdict-side h3 { font-family: 'Bebas Neue', sans-serif; font-size: 1.8rem; letter-spacing: 1px; margin-bottom: 16px; }
+    .verdict-side.fort h3 { color: var(--fort); border-left: 4px solid var(--fort); padding-left: 16px; }
+    .verdict-side.cod h3 { color: var(--cod); border-left: 4px solid var(--cod); padding-left: 16px; }
+    .pro { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; font-size: 0.88rem; color: #ccc; }
+    .pro::before { content: '✓'; font-weight: 700; flex-shrink: 0; }
+    .fort .pro::before { color: var(--fort); }
+    .cod .pro::before { color: var(--cod); }
+
+    .guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .guide { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 22px; text-decoration: none; color: inherit; transition: border-color 0.2s; }
+    .guide:hover { border-color: var(--cod); }
+    .guide-num { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; color: var(--border); margin-bottom: 8px; }
+    .guide h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; }
+    .guide p { font-size: 0.8rem; color: var(--muted); }
+
+    .newsletter-wrap { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--fort); border-radius: 8px; padding: 48px 40px; text-align: center; max-width: 600px; margin: 0 auto; }
+    .newsletter-title { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; letter-spacing: 2px; margin-bottom: 8px; }
+    .newsletter-sub { color: #888; font-size: 0.9rem; margin-bottom: 28px; line-height: 1.6; }
+    .newsletter-form { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .newsletter-input { flex: 1; min-width: 220px; padding: 14px 18px; background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 4px; color: #fff; font-size: 0.9rem; outline: none; }
+    .newsletter-btn { padding: 14px 28px; background: var(--fort); color: #000; font-weight: 700; font-size: 0.85rem; letter-spacing: 1px; text-transform: uppercase; border: none; border-radius: 4px; cursor: pointer; }
+
+    footer { text-align: center; padding: 40px 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.8rem; }
+    footer a { color: var(--green); text-decoration: none; }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s, transform 0.6s; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 600px) {
+      nav { padding: 14px 20px; }
+      .nav-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="logo" href="#">legendary.mind 💀</a>
+    <ul class="nav-links">
+      <li><a href="#comparison">Comparison</a></li>
+      <li><a href="#verdict">Verdict</a></li>
+      <li><a href="#guides">Guides</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="badge">🔥 The Debate Is Over</span>
+      <h1>
+        <span class="fort">Fortnite</span><br>
+        <span class="vs">vs</span><br>
+        <span class="cod">COD</span>
+      </h1>
+      <p>We ended it. No cap — full breakdown of every category. Graphics, gameplay, maps, competitive, money, and more. The honest answer fr fr.</p>
+      <div class="hero-btns">
+        <a class="btn btn-fort" href="#comparison">See Comparison 🎮</a>
+        <a class="btn btn-ghost" href="#guides">Read Guides</a>
+        <a class="btn btn-cod" href="#verdict">Final Verdict 💀</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats reveal">
+    <div class="stat"><div class="stat-num">6</div><div class="stat-label">Categories</div></div>
+    <div class="stat"><div class="stat-num">350M</div><div class="stat-label">Fortnite Players</div></div>
+    <div class="stat"><div class="stat-num">500M</div><div class="stat-label">COD Players</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">No Fluff</div></div>
+  </div>
+
+  <section id="comparison">
+    <div class="reveal">
+      <div class="section-title">THE COMPARISONS 🎮</div>
+      <div class="section-sub">Click any card to go deep</div>
+    </div>
+    <div class="cards reveal">
+      <a class="card" href="pages/graphics.html">
+        <div class="card-tag">Graphics</div>
+        <h3>Visuals & Art Style</h3>
+        <p>Fortnite's cartoon universe vs COD's hyper-realistic military look. Which actually looks better?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+      <a class="card" href="pages/gameplay.html">
+        <div class="card-tag">Gameplay</div>
+        <h3>Mechanics & Skill</h3>
+        <p>Building vs pure shooting. Which has the higher skill ceiling and which is actually more fun?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+      <a class="card" href="pages/maps.html">
+        <div class="card-tag">Maps</div>
+        <h3>Maps & World Design</h3>
+        <p>Fortnite's rotating island vs COD's classic multiplayer maps. Which map design wins?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+      <a class="card cod-card" href="pages/free-vs-paid.html">
+        <div class="card-tag">Price</div>
+        <h3>Free vs Paid</h3>
+        <p>Fortnite is free. COD costs money. But which actually gives you more value fr fr?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+      <a class="card cod-card" href="pages/competitive.html">
+        <div class="card-tag">Competitive</div>
+        <h3>Ranked & Esports</h3>
+        <p>Fortnite World Cup vs COD League. Which has the better competitive scene in 2025?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+      <a class="card cod-card" href="pages/community.html">
+        <div class="card-tag">Community</div>
+        <h3>Player Count & Vibe</h3>
+        <p>Which community is bigger, less toxic, and actually more fun to be part of?</p>
+        <div class="card-arrow">Read more →</div>
+      </a>
+    </div>
+  </section>
+
+  <section id="verdict" style="padding-top:0">
+    <div class="reveal">
+      <div class="section-title">THE VERDICT 💀</div>
+      <div class="section-sub">No cap — the real answer after testing both</div>
+    </div>
+    <div class="verdict reveal">
+      <div class="verdict-side fort">
+        <h3>Fortnite Wins At</h3>
+        <div class="pro">Completely free — zero cost to download and play</div>
+        <div class="pro">Crossplay on every device including mobile</div>
+        <div class="pro">Constant fresh content — new map, collabs, events every season</div>
+        <div class="pro">Better for casual and younger players</div>
+        <div class="pro">Higher prize pools in competitive — Fortnite World Cup paid $30M</div>
+        <div class="pro">No-build mode means anyone can pick it up instantly</div>
+      </div>
+      <div class="verdict-side cod">
+        <h3>COD Wins At</h3>
+        <div class="pro">Realistic gunplay — guns feel and sound actually good</div>
+        <div class="pro">Wider game mode variety — multiplayer, Warzone, Zombies, Campaign</div>
+        <div class="pro">Better ranked competitive experience for serious players</div>
+        <div class="pro">More satisfying for FPS veterans who want pure shooting</div>
+        <div class="pro">Warzone is free and keeps the player base massive</div>
+        <div class="pro">Better storytelling in campaign mode fr fr</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="reveal">
+      <div class="section-title">GUIDES & TIPS 📖</div>
+      <div class="section-sub">Level up in both games — don't get cooked</div>
+    </div>
+    <div class="guides reveal">
+      <a class="guide" href="pages/fortnite-tips.html">
+        <div class="guide-num">01</div>
+        <h4>Fortnite Tips for Beginners</h4>
+        <p>Don't get eliminated in the first 30 seconds. This guide fixes that fr fr.</p>
+      </a>
+      <a class="guide" href="pages/cod-loadouts.html">
+        <div class="guide-num">02</div>
+        <h4>Best COD Loadouts 2025</h4>
+        <p>The actual meta loadouts that pros run — no trash builds.</p>
+      </a>
+      <a class="guide" href="pages/fortnite-chapter6.html">
+        <div class="guide-num">03</div>
+        <h4>Fortnite Chapter 6 — What Changed</h4>
+        <p>New map, new mechanics, new meta. Everything you need to know.</p>
+      </a>
+      <a class="guide" href="pages/which-game.html">
+        <div class="guide-num">04</div>
+        <h4>Which Should YOU Play?</h4>
+        <p>Honest answer based on your playstyle. No cap just the real take.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="newsletter" style="padding-top:0">
+    <div class="newsletter-wrap reveal">
+      <div style="font-size:2rem;margin-bottom:12px">🎮</div>
+      <div class="newsletter-title">GET FREE GAMING TIPS</div>
+      <p class="newsletter-sub">Drop your email. We send you Fortnite & COD tips, meta updates, and fire guides every week. No spam, no cap.</p>
+      <form class="newsletter-form" action="https://formsubmit.co/65242c239cce976e2babb10146be5ef6" method="POST">
+        <input type="hidden" name="_subject" value="New legendary.mind subscriber — FortCOD!" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://yoursearch2008-web.github.io/fortcod-site/?subscribed=1" />
+        <input class="newsletter-input" type="email" name="email" placeholder="your@email.com" required />
+        <button class="newsletter-btn" type="submit">Send Me Tips →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p style="margin-bottom:8px"><a href="#">legendary.mind</a> — gaming content, no cap</p>
+    <p>Also check out <a href="https://yoursearch2008-web.github.io/legendary-mind-site/">GTA VI vs GTA V</a></p>
+  </footer>
+
+  <script src="pages/banners.js"></script>
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
